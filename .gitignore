@@ -1,0 +1,10 @@
+# Fotos enviadas localmente durante testes (mantém a pasta fotos/ no Git)
+fotos/*
+!fotos/.gitkeep
+
+# Arquivos temporários de sistema e editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
